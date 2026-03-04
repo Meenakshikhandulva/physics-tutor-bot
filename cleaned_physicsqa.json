@@ -1,0 +1,1998 @@
+[
+    {
+        "instruction": "State Newton\u2019s first law of motion.",
+        "response": "Step 1: Recall that Newton\u2019s first law is also called the law of inertia. Step 2: It states that a body continues in its state of rest or uniform motion unless acted upon by an external force. Step 3: This means no net force implies no acceleration.\" If no net external force acts on a body, it remains at rest or moves with constant velocity."
+    },
+    {
+        "instruction": "A block of mass 2 kg slides down a smooth incline of angle 30\u00b0. Find its acceleration (g=9.8 m/s\u00b2).",
+        "response": "Step 1: Weight = mg = 2*9.8 = 19.6 N. Step 2: Component of weight along incline = mg*sin\u03b8 = 19.6*0.5 = 9.8 N. Step 3: Net force along incline = 9.8 N. Step 4: Acceleration = F/m = 9.8/2 = 4.9 m/s\u00b2.\" 4.9 m/s\u00b2"
+    },
+    {
+        "instruction": "State the mirror formula for spherical mirrors.",
+        "response": "Step 1: In mirror problems Step 2: The mirror formula relates object distance (u) Step 3: It is derived using geometry of similar triangles.\" 1/f = 1/v + 1/u"
+    },
+    {
+        "instruction": "A convex lens of focal length 20 cm forms an image of an object placed 60 cm away. Find the image distance.",
+        "response": "Step 1: Use lens formula: 1/f = 1/v - 1/u. Step 2: f = 20 cm Step 3: 1/20 = 1/v - 1/(-60) = 1/v + 1/60. Step 4: 1/v = 1/20 - 1/60 = (3-1)/60 = 2/60 = 1/30. Step 5: v = 30 cm.\" 30 cm"
+    },
+    {
+        "instruction": "State Ohm\u2019s law.",
+        "response": "Step 1: Ohm\u2019s law relates current Step 2: At constant temperature Step 3: Formula: V = IR.\" V = IR"
+    },
+    {
+        "instruction": "A 12 V battery is connected across a 6 \u03a9 resistor. Find the current.",
+        "response": "Step 1: Apply Ohm\u2019s law: V = IR. Step 2: Rearranging Step 3: I = 12/6 = 2 A.\" 2 A"
+    },
+    {
+        "instruction": "State the first law of thermodynamics.",
+        "response": "Step 1: The first law is based on conservation of energy. Step 2: It relates heat (Q) Step 3: Formula: Q = \u0394U + W.\" Q = \u0394U + W"
+    },
+    {
+        "instruction": "An engine absorbs 2000 J heat and does 1500 J work. Find the change in internal energy.",
+        "response": "Step 1: Apply first law: Q = \u0394U + W. Step 2: \u0394U = Q - W = 2000 - 1500. Step 3: \u0394U = 500 J.\" \"What is the relation between wave speed Step 2: Wave speed (v) equals frequency (f) times wavelength (\u03bb).\" v = f \u03bb"
+    },
+    {
+        "instruction": "A sound wave has frequency 200 Hz and wavelength 1.7 m. Find speed of sound.",
+        "response": "Step 1: Use v = f\u03bb. Step 2: v = 200 * 1.7 = 340 m/s.\" 340 m/s"
+    },
+    {
+        "instruction": "What is the photoelectric effect?",
+        "response": "Step 1: Photoelectric effect occurs when light incident on a metal surface ejects electrons. Step 2: Energy of photon = work function + kinetic energy of emitted electron. Step 3: It confirmed particle nature of light.\" Emission of electrons from a metal surface when light of sufficient frequency falls on it."
+    },
+    {
+        "instruction": "A photon of energy 5 eV strikes a metal with work function 2 eV. Find maximum kinetic energy of ejected electron.",
+        "response": "Step 1: Einstein\u2019s photoelectric equation: KE_max = E_photon - \u03a6. Step 2: KE_max = 5 - 2 = 3 eV.\" 3 eV"
+    },
+    {
+        "instruction": "What is the bias\u2013variance tradeoff in machine learning?",
+        "response": "Step 1: Bias is error from wrong assumptions in model (underfitting). Step 2: Variance is error from model\u2019s sensitivity to training data (overfitting). Step 3: Tradeoff means reducing one increases the other; goal is balance for lowest total error.\" Bias\u2013variance tradeoff is balancing underfitting (high bias) and overfitting (high variance) to minimize generalization error."
+    },
+    {
+        "instruction": "A force of 10 N acts on a body of mass 1 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 10/1. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 20 N acts on a body of mass 2 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 20/2. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 30 N acts on a body of mass 3 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 30/3. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 40 N acts on a body of mass 4 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 40/4. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 50 N acts on a body of mass 5 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 50/5. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 60 N acts on a body of mass 6 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 60/6. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 70 N acts on a body of mass 7 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 70/7. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 80 N acts on a body of mass 8 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 80/8. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 90 N acts on a body of mass 9 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 90/9. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 100 N acts on a body of mass 10 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 100/10. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 110 N acts on a body of mass 11 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 110/11. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 120 N acts on a body of mass 12 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 120/12. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 130 N acts on a body of mass 13 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 130/13. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 140 N acts on a body of mass 14 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 140/14. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 150 N acts on a body of mass 15 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 150/15. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 160 N acts on a body of mass 16 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 160/16. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 170 N acts on a body of mass 17 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 170/17. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 180 N acts on a body of mass 18 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 180/18. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 190 N acts on a body of mass 19 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 190/19. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 200 N acts on a body of mass 20 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 200/20. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 210 N acts on a body of mass 21 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 210/21. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 220 N acts on a body of mass 22 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 220/22. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 230 N acts on a body of mass 23 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 230/23. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 240 N acts on a body of mass 24 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 240/24. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 250 N acts on a body of mass 25 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 250/25. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 260 N acts on a body of mass 26 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 260/26. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 270 N acts on a body of mass 27 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 270/27. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 280 N acts on a body of mass 28 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 280/28. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 290 N acts on a body of mass 29 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 290/29. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 300 N acts on a body of mass 30 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 300/30. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 310 N acts on a body of mass 31 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 310/31. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 320 N acts on a body of mass 32 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 320/32. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 330 N acts on a body of mass 33 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 330/33. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 340 N acts on a body of mass 34 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 340/34. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 350 N acts on a body of mass 35 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 350/35. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 360 N acts on a body of mass 36 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 360/36. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 370 N acts on a body of mass 37 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 370/37. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 380 N acts on a body of mass 38 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 380/38. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 390 N acts on a body of mass 39 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 390/39. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 400 N acts on a body of mass 40 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 400/40. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 410 N acts on a body of mass 41 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 410/41. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 420 N acts on a body of mass 42 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 420/42. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 430 N acts on a body of mass 43 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 430/43. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 440 N acts on a body of mass 44 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 440/44. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 450 N acts on a body of mass 45 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 450/45. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 460 N acts on a body of mass 46 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 460/46. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 470 N acts on a body of mass 47 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 470/47. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 480 N acts on a body of mass 48 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 480/48. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 490 N acts on a body of mass 49 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 490/49. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A force of 500 N acts on a body of mass 50 kg. Find its acceleration.",
+        "response": "Step 1: Use Newton\u2019s second law: F = ma. Step 2: Rearrange for acceleration: a = F/m = 500/50. Step 3: Compute a = 10.0 m/s\u00b2.\" 10.0 m/s\u00b2"
+    },
+    {
+        "instruction": "A block slides down a frictionless incline of angle 15\u00b0. Find acceleration.",
+        "response": "Step 1: Component of gravity along incline = g*sin\u03b8. Step 2: a = 9.8*sin(15\u00b0). Step 3: a = 2.54 m/s\u00b2.\" 2.54 m/s\u00b2"
+    },
+    {
+        "instruction": "A block slides down a frictionless incline of angle 30\u00b0. Find acceleration.",
+        "response": "Step 1: Component of gravity along incline = g*sin\u03b8. Step 2: a = 9.8*sin(30\u00b0). Step 3: a = 4.9 m/s\u00b2.\" 4.9 m/s\u00b2"
+    },
+    {
+        "instruction": "A block slides down a frictionless incline of angle 45\u00b0. Find acceleration.",
+        "response": "Step 1: Component of gravity along incline = g*sin\u03b8. Step 2: a = 9.8*sin(45\u00b0). Step 3: a = 6.93 m/s\u00b2.\" 6.93 m/s\u00b2"
+    },
+    {
+        "instruction": "A block slides down a frictionless incline of angle 60\u00b0. Find acceleration.",
+        "response": "Step 1: Component of gravity along incline = g*sin\u03b8. Step 2: a = 9.8*sin(60\u00b0). Step 3: a = 8.49 m/s\u00b2.\" 8.49 m/s\u00b2"
+    },
+    {
+        "instruction": "A block slides down a frictionless incline of angle 75\u00b0. Find acceleration.",
+        "response": "Step 1: Component of gravity along incline = g*sin\u03b8. Step 2: a = 9.8*sin(75\u00b0). Step 3: a = 9.47 m/s\u00b2.\" 9.47 m/s\u00b2"
+    },
+    {
+        "instruction": "Concept check 69: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 70: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 71: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 72: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 73: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 74: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 75: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 76: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 77: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 78: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 79: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 80: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 81: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 82: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 83: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 84: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 85: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 86: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 87: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 88: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 89: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 90: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 91: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 92: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 93: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 94: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 95: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 96: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 97: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 98: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 99: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 100: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 101: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 102: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 103: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 104: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 105: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 106: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 107: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 108: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 109: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 110: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 111: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 112: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 113: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 114: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 115: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 116: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 117: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 118: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 119: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 120: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 121: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 122: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 123: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 124: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 125: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 126: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 127: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 128: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 129: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 130: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 131: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 132: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 133: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 134: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 135: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 136: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 137: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 138: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 139: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 140: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 141: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 142: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 143: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 144: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 145: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 146: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 147: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 148: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 149: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 150: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 151: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 152: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 153: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 154: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 155: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 156: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 157: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 158: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 159: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 160: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 161: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 162: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 163: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 164: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 165: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 166: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 167: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 168: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 169: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 170: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 171: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 172: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 173: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 174: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 175: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 176: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 177: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 178: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 179: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 180: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 181: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 182: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 183: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 184: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 185: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 186: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 187: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 188: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 189: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 190: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 191: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 192: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 193: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 194: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 195: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 196: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 197: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 198: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 199: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 200: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 201: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 202: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 203: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 204: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 205: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 206: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 207: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 208: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 209: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 210: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 211: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 212: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 213: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 214: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 215: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 216: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 217: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 218: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 219: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 220: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 221: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 222: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 223: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 224: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 225: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 226: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 227: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 228: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 229: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 230: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 231: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 232: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 233: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 234: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 235: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 236: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 237: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 238: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 239: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 240: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 241: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 242: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 243: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 244: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 245: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 246: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 247: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 248: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 249: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 250: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 251: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 252: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 253: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 254: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 255: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 256: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 257: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 258: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 259: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 260: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 261: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 262: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 263: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 264: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 265: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 266: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 267: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 268: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 269: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 270: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 271: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 272: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 273: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 274: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 275: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 276: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 277: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 278: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 279: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 280: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 281: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 282: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 283: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 284: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 285: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 286: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 287: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 288: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 289: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 290: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 291: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 292: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 293: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 294: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 295: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 296: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 297: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 298: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 299: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 300: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 301: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 302: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 303: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 304: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 305: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 306: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 307: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 308: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 309: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 310: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 311: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 312: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 313: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 314: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 315: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 316: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 317: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 318: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 319: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 320: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 321: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 322: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 323: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 324: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 325: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 326: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 327: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 328: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 329: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 330: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 331: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 332: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 333: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 334: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 335: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 336: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 337: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 338: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 339: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 340: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 341: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 342: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 343: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 344: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 345: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 346: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 347: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 348: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 349: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 350: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 351: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 352: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 353: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 354: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 355: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 356: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 357: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 358: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 359: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 360: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 361: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 362: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 363: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 364: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 365: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 366: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 367: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 368: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 369: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 370: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 371: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 372: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 373: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 374: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 375: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 376: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 377: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 378: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 379: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 380: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 381: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 382: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 383: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 384: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 385: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 386: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 387: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 388: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 389: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 390: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 391: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 392: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 393: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 394: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 395: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 396: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 397: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 398: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 399: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 400: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 401: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 402: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 403: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 404: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 405: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 406: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 407: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 408: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 409: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 410: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 411: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 412: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 413: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 414: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 415: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 416: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 417: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 418: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 419: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 420: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 421: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 422: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 423: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 424: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 425: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 426: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 427: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 428: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 429: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 430: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 431: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 432: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 433: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 434: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 435: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 436: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 437: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 438: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 439: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 440: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 441: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 442: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 443: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 444: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 445: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 446: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 447: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 448: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 449: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 450: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 451: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 452: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 453: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 454: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 455: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 456: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 457: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 458: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 459: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 460: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 461: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 462: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 463: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 464: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 465: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 466: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 467: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 468: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 469: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 470: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 471: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 472: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 473: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 474: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 475: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 476: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 477: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 478: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 479: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 480: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 481: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 482: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 483: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 484: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 485: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 486: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 487: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 488: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 489: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 490: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 491: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 492: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 493: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 494: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 495: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 496: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 497: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 498: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 499: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    },
+    {
+        "instruction": "Concept check 500: State Coulomb\u2019s law.",
+        "response": "Step 1: Coulomb\u2019s law describes electrostatic force between two point charges. Step 2: Force is proportional to product of charges and inversely proportional to square of distance. Step 3: Formula: F = k q1 q2 / r\u00b2.\" F = k q1 q2 / r\u00b2"
+    }
+]

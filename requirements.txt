@@ -1,0 +1,25 @@
+# Core
+torch>=2.2.0
+transformers>=4.41.0
+accelerate>=0.30.0
+bitsandbytes>=0.43.0
+datasets>=2.19.0
+peft>=0.11.0
+trl>=0.9.6
+
+# Evaluation
+nltk>=3.9
+evaluate>=0.4.2
+rouge-score>=0.1.2
+
+# RAG
+langchain>=0.2.10
+faiss-cpu>=1.8.0
+sentence-transformers>=3.0.1
+pypdf>=4.2.0
+
+# UI
+gradio>=4.44.0
+
+# Optional
+huggingface_hub>=0.24.2
